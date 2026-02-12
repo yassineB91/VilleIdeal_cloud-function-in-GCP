@@ -1,0 +1,1 @@
+![alt text](<Architecture Documentation - Web scraping Architecture cities analytisc.png>)
